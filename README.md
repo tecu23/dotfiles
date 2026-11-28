@@ -168,7 +168,7 @@ export SOME_API_KEY=your_key_here
 
 **`claude/CLAUDE.md`** - global instructions that Claude Code loads in every session, linked to `~/.claude/CLAUDE.md`:
 
-- Response style: answer first, short
+- Response and writing style: short first, detail only on request
 - Code style: the smallest change that solves the task
 - PR descriptions, PR comments and replies to review feedback, written for a human reviewer
 

@@ -23,6 +23,7 @@ dotfiles/
 ├── cheatsheets/          # Quick reference guides
 │   ├── GO_CHEATSHEET.md
 │   └── TMUX_CHEATSHEET.md
+├── claude/               # Global Claude Code instructions (linked to ~/.claude/CLAUDE.md)
 ├── docs/                 # Documentation (docsify site)
 ├── ghostty/              # Ghostty terminal emulator config
 ├── git/                  # Git configuration

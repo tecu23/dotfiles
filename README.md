@@ -14,6 +14,8 @@ dotfiles/
 ├── cheatsheets/
 │   ├── GO_CHEATSHEET.md   # Go development reference
 │   └── TMUX_CHEATSHEET.md # Tmux keybindings reference
+├── claude/
+│   └── CLAUDE.md    # Global Claude Code instructions
 ├── ghostty/
 │   └── config       # Ghostty terminal configuration
 ├── git/
@@ -161,6 +163,16 @@ export GOPRIVATE=github.com/algolia
 export SOME_API_KEY=your_key_here
 # Add any other machine-specific settings
 ```
+
+### Claude Code
+
+**`claude/CLAUDE.md`** - global instructions that Claude Code loads in every session, linked to `~/.claude/CLAUDE.md`:
+
+- Response style: answer first, short
+- Code style: the smallest change that solves the task
+- PR descriptions, PR comments and replies to review feedback, written for a human reviewer
+
+The root `CLAUDE.md` is a different file: it describes this repository. Keep work-specific instructions out of the tracked file, as with `private.zsh`.
 
 ## Cheat Sheets
 

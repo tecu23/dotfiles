@@ -57,6 +57,7 @@ echo "  ~/.zprofile -> $DOTFILES_DIR/zsh/.zprofile"
 echo "  ~/.config/nvim -> $DOTFILES_DIR/nvim"
 echo "  ~/.config/tmux -> $DOTFILES_DIR/tmux"
 echo "  ~/.config/ghostty -> $DOTFILES_DIR/ghostty"
+echo "  ~/.claude/CLAUDE.md -> $DOTFILES_DIR/claude/CLAUDE.md"
 echo "  ~/.config/mise/config.toml -> $DOTFILES_DIR/mise/config.toml"
 echo ""
 

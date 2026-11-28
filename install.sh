@@ -143,6 +143,13 @@ echo "Installing ghostty configuration..."
 backup_if_exists "$HOME/.config/ghostty"
 link_file "$DOTFILES_DIR/ghostty" "$HOME/.config/ghostty"
 
+# Install Claude Code global instructions
+echo ""
+echo "Installing Claude Code configuration..."
+mkdir -p "$HOME/.claude"
+backup_if_exists "$HOME/.claude/CLAUDE.md"
+link_file "$DOTFILES_DIR/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
+
 echo ""
 echo -e "${GREEN}Dotfiles installation complete!${NC}"
 
